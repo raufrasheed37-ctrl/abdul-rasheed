@@ -412,7 +412,7 @@ h1, h2, h3 {
   background: var(--section-bg);
   padding: 40px 0;
   border-top: 1px solid var(--line);
-  margin: auto;
+  margin: 0;
 }
 
 .footer-container {
@@ -453,9 +453,11 @@ h1, h2, h3 {
 }
 
 .footer-bottom {
-  text-align: center;
   color: var(--muted);
-  margin-top: 20px;
+  margin-top: 25px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  text-align: center;
 }
 
 
